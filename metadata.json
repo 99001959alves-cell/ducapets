@@ -1,0 +1,6 @@
+{
+  "name": "Duca Pet's",
+  "description": "Pet shop em Barreiras - BA com produtos, cuidado e atendimento atencioso para cães e gatos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
