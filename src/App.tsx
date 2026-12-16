@@ -1,5 +1,4 @@
 import { useEffect, useState } from 'react';
-import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
 import { ProductsSection } from './components/ProductsSection';
 import { DifferentialsSection } from './components/DifferentialsSection';
@@ -37,7 +36,6 @@ export default function App() {
         </div>
       )}
 
-      <Navbar />
       <main className="flex flex-1 flex-col">
         <HeroSection />
         <ProductsSection />

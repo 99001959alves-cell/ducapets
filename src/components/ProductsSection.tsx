@@ -143,15 +143,15 @@ export function ProductsSection() {
   return (
     <section
       id="produtos"
-      className="overflow-x-clip bg-gradient-to-br from-sky-100 via-sky-50 to-sky-100/90 py-8 sm:py-12 lg:py-14"
+      className="overflow-x-clip bg-white py-6 sm:py-8 lg:py-10"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="max-w-2xl">
-          <p className="text-xs font-medium text-sky-800 sm:text-sm">Categorias na loja</p>
-          <h2 className="mt-1.5 text-balance text-2xl font-bold tracking-tight text-slate-900 sm:mt-2 sm:text-3xl lg:text-4xl">
+        <div className="max-w-xl">
+          <p className="text-[11px] font-medium text-sky-700">Categorias na loja</p>
+          <h2 className="mt-1 text-balance text-[17px] font-bold tracking-tight text-slate-900 sm:text-xl lg:text-2xl">
             Tudo o que seu melhor amigo precisa.
           </h2>
-          <p className="mt-2 text-[15px] leading-relaxed text-slate-700 sm:mt-2.5 sm:text-base">
+          <p className="mt-1 text-xs leading-relaxed text-slate-600 sm:mt-1.5 sm:text-sm">
             Itens selecionados para cuidar da alimentação, higiene, conforto e diversão de cães e
             gatos com praticidade.
           </p>
@@ -172,38 +172,38 @@ export function ProductsSection() {
               e.stopPropagation();
             }
           }}
-          className={`no-scrollbar -mx-4 mt-5 flex touch-pan-x select-none gap-4 overflow-x-auto px-4 pb-1 sm:mx-0 sm:mt-6 sm:gap-5 sm:px-0 ${
+          className={`no-scrollbar -mx-4 mt-3.5 flex touch-auto select-none gap-3 overflow-x-auto px-4 pb-1 sm:mx-0 sm:mt-5 sm:gap-3.5 sm:px-0 ${
             isDragging ? 'cursor-grabbing' : 'cursor-grab'
           }`}
         >
           {PRODUCT_CATEGORIES.map((category) => (
             <article
               key={category.id}
-              className="group flex w-[78vw] max-w-[300px] shrink-0 flex-col overflow-hidden rounded-2xl border border-sky-100 bg-white transition-all duration-200 hover:-translate-y-0.5 hover:border-sky-200 sm:w-[320px] sm:max-w-none lg:w-[340px]"
+              className="group flex w-[58vw] max-w-[205px] shrink-0 flex-col overflow-hidden rounded-xl border border-sky-100 bg-white shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-sky-200 sm:w-[225px] sm:max-w-none lg:w-[240px]"
             >
-              <div className="aspect-[16/11] w-full overflow-hidden border-b border-sky-50 bg-sky-50 sm:aspect-[5/4]">
+              <div className="aspect-[16/10] w-full overflow-hidden border-b border-sky-50 bg-sky-50 sm:aspect-[4/3]">
                 <CategoryVisual category={category} />
               </div>
 
-              <div className="flex flex-1 flex-col p-4 sm:p-5">
-                <p className="text-xs font-medium text-sky-700">{category.audience}</p>
-                <h3 className="mt-1 text-base font-bold text-slate-900 sm:text-lg">
+              <div className="flex flex-1 flex-col p-3 sm:p-3.5">
+                <p className="text-[10.5px] font-medium text-sky-700">{category.audience}</p>
+                <h3 className="mt-0.5 text-sm font-bold text-slate-900 sm:text-[15px]">
                   {category.title}
                 </h3>
-                <p className="mt-1.5 flex-1 text-sm leading-relaxed text-slate-600">
+                <p className="mt-1 flex-1 text-[11.5px] leading-relaxed text-slate-600 sm:text-xs">
                   {category.description}
                 </p>
 
-                <div className="mt-3.5 border-t border-sky-50 pt-2.5 sm:mt-4 sm:pt-3">
+                <div className="mt-2.5 border-t border-sky-50 pt-2 sm:mt-3">
                   <a
                     href={buildWhatsAppUrl(category.whatsappTopic)}
                     target="_blank"
                     rel="noopener noreferrer"
                     draggable={false}
-                    className="inline-flex min-h-[44px] w-full items-center justify-between gap-1.5 rounded-lg bg-sky-50/70 px-3.5 text-sm font-semibold text-sky-800 transition-colors hover:bg-sky-100/80 hover:text-sky-900 sm:min-h-0 sm:w-auto sm:justify-start sm:bg-transparent sm:px-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600"
+                    className="inline-flex min-h-[34px] w-full items-center justify-between gap-1 whitespace-nowrap rounded-lg bg-sky-50/70 px-2.5 text-[11px] font-semibold text-sky-800 transition-colors hover:bg-sky-100/80 hover:text-sky-900 sm:min-h-0 sm:w-auto sm:justify-start sm:bg-transparent sm:px-0 sm:text-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600"
                   >
                     <span>Consultar disponibilidade</span>
-                    <ArrowUpRight className="h-4 w-4 shrink-0" aria-hidden="true" />
+                    <ArrowUpRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                   </a>
                 </div>
               </div>

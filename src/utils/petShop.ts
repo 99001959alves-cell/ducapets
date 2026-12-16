@@ -44,7 +44,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
   {
     id: 'racoes',
     title: 'Rações e alimentação',
-    audience: 'Cães e gatos · Todas as fases',
+    audience: 'Sabor · Nutrição equilibrada',
     description:
       'Opções pensadas para cada fase da vida, contribuindo para a energia, disposição e bem-estar diário do seu pet.',
     filterGroup: 'nutrition',
@@ -72,9 +72,9 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     description:
       'Itens variados que incentivam o movimento, reduzem o tédio e tornam os momentos de brincadeira ainda mais alegres.',
     filterGroup: 'care',
-    imagePath: '/assets/aistudio/e9a90c1b08fbf209b4ae996706c86e1f_45fb8021.jpg',
-    imageAlt: 'Cão golden retriever e gato rajado brincando com bolinhas coloridas',
-    imagePosition: 'object-[center_35%]',
+    imagePath: '/assets/aistudio/60f0122082de9b10f86dfc32322fa50f_2883aaa0.jpg',
+    imageAlt: 'Gato branco e cachorro golden retriever com corda colorida e bolinhas de brinquedo no tapete',
+    imagePosition: 'object-bottom',
     whatsappTopic: 'Brinquedos e diversão',
   },
   {
